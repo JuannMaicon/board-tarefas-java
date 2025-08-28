@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board de Tarefas</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Board de Tarefas</h1>
+    <form id="new-task-form">
+      <input id="title" placeholder="Título da tarefa" maxlength="140" required />
+      <input id="desc" placeholder="Descrição (opcional)" maxlength="2000" />
+      <select id="priority">
+        <option value="LOW">LOW</option>
+        <option value="MEDIUM" selected>MEDIUM</option>
+        <option value="HIGH">HIGH</option>
+        <option value="CRITICAL">CRITICAL</option>
+      </select>
+      <input id="due" type="date" />
+      <button type="submit">Adicionar</button>
+    </form>
+  </header>
+
+  <main class="columns">
+    <section data-status="TODO">
+      <h2>To Do</h2>
+      <ul id="col-TODO"></ul>
+    </section>
+    <section data-status="DOING">
+      <h2>Doing</h2>
+      <ul id="col-DOING"></ul>
+    </section>
+    <section data-status="DONE">
+      <h2>Done</h2>
+      <ul id="col-DONE"></ul>
+    </section>
+  </main>
+
+  <template id="task-tpl">
+    <li class="task">
+      <div class="top">
+        <strong class="title"></strong>
+        <small class="meta"></small>
+      </div>
+      <p class="desc"></p>
+      <div class="actions">
+        <button data-action="left">◀</button>
+        <button data-action="right">▶</button>
+        <button data-action="delete">🗑</button>
+      </div>
+    </li>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>

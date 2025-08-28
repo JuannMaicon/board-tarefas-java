@@ -1,0 +1,19 @@
+* { box-sizing: border-box; font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; background: #0b1020; color: #f2f4ff; }
+header { display: flex; align-items: center; gap: 16px; padding: 16px; background: #121736; position: sticky; top:0; }
+h1 { margin: 0 16px 0 0; font-size: 22px; }
+header form { display: flex; gap: 8px; flex-wrap: wrap; width: 100%; }
+header input, header select, header button { padding: 8px 10px; border-radius: 8px; border: 1px solid #2a2f55; background: #0f1430; color:#fff; }
+header button { background: #3343ff; border-color: #3343ff; cursor: pointer; }
+.columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 16px; }
+section { background: #111834; padding: 12px; border: 1px solid #2a2f55; border-radius: 12px; }
+h2 { margin: 0 0 8px 0; font-size: 18px; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.task { background: #0f1430; border: 1px solid #2a2f55; border-radius: 12px; padding: 10px; display: grid; gap: 6px; }
+.task .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.task .title { font-size: 15px; }
+.task .meta { opacity: .7; }
+.task .desc { margin: 0; opacity: .9; font-size: 14px; }
+.actions { display: flex; gap: 6px; }
+.actions button { background: #19204a; border: 1px solid #2a2f55; color: #fff; border-radius: 8px; padding: 6px 8px; cursor: pointer; }
+.actions button:hover { filter: brightness(1.2); }
